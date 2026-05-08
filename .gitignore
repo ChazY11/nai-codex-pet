@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local temp/output
+tmp/
+*.log
+
+# Large/generated image previews can be recreated or already live in hatch-runs.
+*.mp4
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
