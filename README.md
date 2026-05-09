@@ -2,7 +2,8 @@
 
 Nai is a sunny yellow custom Codex desktop pet with a soft NaiLong-inspired look:
 round pear-shaped body, cream belly, pale green eyes, tiny straight mouth, and
-gray-brown hands and feet.
+gray-brown hands and feet. This version includes expressive skyward laughing
+and laugh-fall poses.
 
 This repository contains the ready-to-install pet package plus a contact sheet
 for visual review.
@@ -44,8 +45,8 @@ The spritesheet uses 192x208 cells, 8 columns, and 9 rows:
 | 2 | running-left | 8 |
 | 3 | waving | 4 |
 | 4 | jumping | 5 |
-| 5 | failed | 8 |
-| 6 | waiting | 6 |
+| 5 | failed / laugh-fall | 8 |
+| 6 | waiting / skyward laugh | 6 |
 | 7 | running | 6 |
 | 8 | review | 6 |
 
