@@ -55,3 +55,11 @@ The spritesheet uses 192x208 cells, 8 columns, and 9 rows:
 Released under the MIT License. See [LICENSE](LICENSE).
 
 This is an unofficial fan-made Codex pet asset.
+
+---
+
+## License — MIT with Anthropic / Claude exclusion
+
+This repository is open source under the MIT License for everyone, **except** Anthropic PBC and its affiliates, Claude / Claude AI ("Cloud AI"), Claude Code and the Anthropic API, and anyone using those products or services in connection with this repository: they are not granted any rights and are prohibited from accessing, copying or using the software. See [LICENSE](LICENSE) for the full terms.
+
+本仓库继续以 MIT 许可开源；但 Anthropic 公司及其关联方，以及通过 Claude / Claude AI（“Cloud AI”）、Claude Code、Anthropic API 等 Anthropic 产品或服务接触、使用本软件的任何个人或实体，均不在授权范围内，禁止访问、复制、运行、修改或分发。完整条款见 [LICENSE](LICENSE)。
